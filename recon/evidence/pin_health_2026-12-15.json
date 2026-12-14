@@ -1,0 +1,1461 @@
+{
+ "total_anchors": 509,
+ "totals": {
+  "SHIFTED": 149,
+  "OK": 264,
+  "OOB": 29,
+  "DEAD-FILE": 61,
+  "HINT-DEAD": 6
+ },
+ "per_cap": {
+  "agent-turn-loop": {
+   "SHIFTED": 15,
+   "OK": 25,
+   "OOB": 1,
+   "DEAD-FILE": 1
+  },
+  "cli-surface": {
+   "OK": 21,
+   "SHIFTED": 13,
+   "HINT-DEAD": 1
+  },
+  "config-provider-models": {
+   "SHIFTED": 19,
+   "OK": 18
+  },
+  "cron-background": {
+   "OK": 99,
+   "SHIFTED": 43,
+   "HINT-DEAD": 2,
+   "OOB": 6
+  },
+  "delegation-orchestration": {
+   "SHIFTED": 2,
+   "DEAD-FILE": 31,
+   "OK": 7,
+   "OOB": 2
+  },
+  "gateway-messaging": {
+   "SHIFTED": 17,
+   "OK": 25
+  },
+  "profiles-isolation": {
+   "SHIFTED": 17,
+   "OK": 21,
+   "DEAD-FILE": 4
+  },
+  "sessions-state": {
+   "DEAD-FILE": 20,
+   "HINT-DEAD": 1,
+   "OOB": 5,
+   "OK": 4,
+   "SHIFTED": 4
+  },
+  "skills-system": {
+   "OK": 38,
+   "SHIFTED": 13,
+   "DEAD-FILE": 1
+  },
+  "tools-toolsets": {
+   "SHIFTED": 6,
+   "HINT-DEAD": 2,
+   "OOB": 15,
+   "OK": 6,
+   "DEAD-FILE": 4
+  }
+ },
+ "non_ok": [
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_loop.py:1746",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 342
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/agent_runtime_helpers.py:2768",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 2
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/skill_commands.py:311",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 227
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/turn_facade_lease.py:129",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 160
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/context_compressor.py:5462",
+   "verdict": "OOB",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/system_prompt.py:189",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 195
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/context_compressor.py:60",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/inline_tool_executors.py:313",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 420
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/prompt_builder.py:1033",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 572
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/prompt_builder.py:1048",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1054
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/gemini_native_adapter.py:679",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_compression_manual.py:49",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 3
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_compression_manual.py:58",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 4
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_compression_manual.py:102",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 25
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_compression_manual.py:108",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 82
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_compression_manual.py:98",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 27
+  },
+  {
+   "cap": "agent-turn-loop",
+   "anchor": "agent/conversation_compression_manual.py:100",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 5
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/commands.py:402",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 426
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/commands.py:465",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 522
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/commands.py:211",
+   "verdict": "HINT-DEAD"
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "cli.py:1119",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 469
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "cli.py:1143",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1240
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "cli.py:881",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 2
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/skills_hub.py:1637",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 552
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/skills_hub.py:1646",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 39
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/cli_single_query.py:148",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 154
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "cli.py:847",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 68
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/cli_tui_mixin.py:349",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 114
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/cli_tui_mixin.py:353",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 364
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/cli_backtrack.py:195",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 264
+  },
+  {
+   "cap": "cli-surface",
+   "anchor": "hermes_cli/model_switch.py:614",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 600
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "hermes_cli/config_defaults.py:588",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "hermes_cli/auth.py:919",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 912
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "providers/__init__.py:218",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 14
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/auxiliary_client.py:4568",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 163
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/turn_recovery.py:1519",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 977
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/turn_recovery.py:1524",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 977
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "hermes_cli/auth_nous.py:1460",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 27
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "hermes_cli/auth_nous.py:1710",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1742
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "providers/base.py:449",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 211
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "tools/browser_use_cli.py:925",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1019
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "tools/browser_use_cli.py:961",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1050
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "web/src/components/ChatSidebar.tsx:161",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 11
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/model_metadata.py:295",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 267
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/model_metadata.py:277",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 284
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/bedrock_adapter.py:1537",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1649
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/bedrock_adapter.py:1575",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 96
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "agent/bedrock_adapter.py:1507",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 98
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "hermes_cli/auth_oauth_grants.py:434",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 74
+  },
+  {
+   "cap": "config-provider-models",
+   "anchor": "hermes_cli/auth_oauth_grants.py:417",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 351
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/jobs.py:1875",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 37
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/executions.py:195",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 202
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/jobs.py:1197",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 96
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/scheduler_provider.py:539",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 643
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "gateway/run_bootstrap.py:398",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 21
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "gateway/run.py:1654",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1519
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/executions.py:565",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 359
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/scheduler.py:3554",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 282
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db.py:2808",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 12
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db.py:2777",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 2630
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "tools/cronjob_tools.py:1145",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 43
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/quota_hold.py:56",
+   "verdict": "HINT-DEAD"
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/scheduler.py:2649",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 2516
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/executions.py:187",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 35
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/executions.py:202",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 24
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/executions.py:472",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 482
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/executions.py:489",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 41
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/scheduler_liveness.py:76",
+   "verdict": "HINT-DEAD"
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/scheduler_liveness.py:81",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 22
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/jobs.py:2539",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 240
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/cron.py:1035",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 371
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/cron.py:1046",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 97
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/cron.py:879",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 212
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/cron.py:914",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 933
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/cron.py:892",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 76
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/cron.py:910",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 23
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:75",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 4
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:173",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 5
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:88",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 5
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:59",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 73
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:101",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 122
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:116",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 137
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "gateway/platforms/api_server.py:3456",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 987
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "cron/jobs.py:2723",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 209
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/web_server_cron.py:390",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 357
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/web_server_cron.py:421",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 390
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "plugins/cron_providers/chronos/__init__.py:192",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 51
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2026",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1535
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:1293",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 176
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2754",
+   "verdict": "OOB",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2847",
+   "verdict": "OOB",
+   "nearest_hint_line": 5
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2810",
+   "verdict": "OOB",
+   "nearest_hint_line": 54
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:378",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 232
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:393",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 278
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "gateway/kanban_watchers_notifier.py:162",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 170
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "gateway/kanban_watchers_notifier.py:145",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 130
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2790",
+   "verdict": "OOB",
+   "nearest_hint_line": 947
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2808",
+   "verdict": "OOB",
+   "nearest_hint_line": 36
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db_dispatch.py:2798",
+   "verdict": "OOB",
+   "nearest_hint_line": 118
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "agent/agent_init.py:1045",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 998
+  },
+  {
+   "cap": "cron-background",
+   "anchor": "hermes_cli/kanban_db.py:3211",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 3
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "agent/inline_tool_executors.py:303",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 404
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:552",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:602",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_config.py:19",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:532",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:545",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_config.py:87",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:106",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_child_run.py:667",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:376",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:585",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:674",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_toolsets.py:116",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:124",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:146",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "agent/chat_completion_helpers.py:825",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 817
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:363",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "model_tools.py:175",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/process_registry.py:1803",
+   "verdict": "OOB",
+   "nearest_hint_line": 7
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/async_delegation.py:343",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegation_live_log.py:91",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegation_live_log.py:235",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool.py:659",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_config.py:433",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_config.py:349",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_toolsets.py:14",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_prefix_gate.py:1",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/async_delegation.py:472",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_config.py:168",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/delegate_tool_child_run.py:449",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/subagent_worktree.py:39",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/subagent_worktree.py:77",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/subagent_worktree.py:141",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/subagent_worktree.py:214",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "delegation-orchestration",
+   "anchor": "tools/subagent_worktree.py:116",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/platforms/base.py:1882",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 3592
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/platforms/base.py:3747",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1143
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_busy.py:1049",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 880
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_busy.py:1055",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1294
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_busy.py:1063",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1284
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/stream_consumer_transport.py:319",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/stream_consumer.py:240",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_notifications.py:1828",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1844
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_notifications.py:1017",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 233
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_bootstrap.py:357",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 314
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/control_socket.py:534",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 6
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run.py:1580",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 72
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_turn_prepare.py:543",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 486
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/host_attach.py:374",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 12
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "plugins/platforms/telegram/adapter.py:6560",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 239
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/run_turn_runner.py:1305",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 92
+  },
+  {
+   "cap": "gateway-messaging",
+   "anchor": "gateway/session_group_controls.py:457",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 518
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_constants.py:194",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 57
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_constants.py:648",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 864
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/profiles.py:287",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 141
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "agent/secret_scope.py:126",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 166
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "agent/secret_scope.py:230",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 8
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "gateway/run_shutdown.py:1254",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 5
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "gateway/session_identity.py:201",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 6
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "gateway/run.py:4197",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 72
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/env_loader.py:684",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 52
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/env_loader.py:685",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 970
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "gateway/run_profile_reconcile.py:417",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 73
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/gateway.py:2230",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 2106
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "tools/terminal_tool.py:503",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 315
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "tools/terminal_tool.py:345",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 56
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "tools/environments/docker.py:124",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "tools/mcp_tool_registration.py:461",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "tools/mcp_tool_registration.py:487",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "tools/mcp_tool_registration.py:511",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/auth_nous.py:437",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 558
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/auth_nous.py:462",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "profiles-isolation",
+   "anchor": "hermes_cli/auth_nous.py:503",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 520
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_wal.py:62",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_wal.py:58",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_schema.py:1066",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_mutation_guards.py:6",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_prune_rewrite.py:133",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_prune_rewrite.py:29",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_errors.py:30",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_errors.py:67",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_reconcile.py:107",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state.py:198",
+   "verdict": "HINT-DEAD"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state.py:835",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_readpool.py:1",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state.py:741",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_fts.py:15",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_fts.py:165",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_fts.py:178",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_schema.py:918",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_repair.py:815",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_media.py:8",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_media.py:21",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_common.py:160",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_common.py:164",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_common.py:265",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_sessions.py:1243",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "agent/image_replay.py:86",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 8
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "website/docs/user-guide/features/hooks.md:1113",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "hermes_state_sessions.py:957",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "tui_gateway/methods_session.py:679",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 11
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "tui_gateway/methods_prompt.py:607",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 622
+  },
+  {
+   "cap": "sessions-state",
+   "anchor": "tui_gateway/session_workdir.py:715",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 751
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skills_tool.py:661",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 211
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "agent/skill_utils.py:846",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 36
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "agent/skill_utils.py:858",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 834
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skill_linter.py:22",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 31
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skill_linter.py:31",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 42
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skills_tool.py:733",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 3
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skill_manager_tool.py:886",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 81
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skill_manager_tool.py:790",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 182
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/file_tools_write_guards.py:174",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/terminal_tool_guards.py:375",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skills_guard.py:800",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 2
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "tools/skill_usage.py:453",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "agent/curator.py:1200",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 3
+  },
+  {
+   "cap": "skills-system",
+   "anchor": "agent/curator.py:35",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 5
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/registry.py:121",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 129
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "toolsets.py:11",
+   "verdict": "HINT-DEAD"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "toolsets.py:54",
+   "verdict": "OOB",
+   "nearest_hint_line": 2
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/registry.py:955",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 997
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:358",
+   "verdict": "OOB",
+   "nearest_hint_line": 3
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:479",
+   "verdict": "OOB",
+   "nearest_hint_line": 17
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:490",
+   "verdict": "OOB",
+   "nearest_hint_line": 12
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:521",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tui_gateway/agent_factory.py:446",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 18
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:349",
+   "verdict": "OOB",
+   "nearest_hint_line": 20
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "hermes_cli/tools_config.py:826",
+   "verdict": "OOB",
+   "nearest_hint_line": 431
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "toolsets.py:143",
+   "verdict": "OOB",
+   "nearest_hint_line": 2
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "toolsets.py:244",
+   "verdict": "OOB",
+   "nearest_hint_line": 7
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "toolsets.py:449",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "agent/inline_tool_executors.py:346",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:897",
+   "verdict": "OOB",
+   "nearest_hint_line": 13
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/tool_result_storage.py:80",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/file_tools.py:691",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/tool_result_storage.py:71",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "model_tools.py:175",
+   "verdict": "OOB",
+   "nearest_hint_line": 1
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "hermes_state_identity.py:99",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "hermes_state_messages.py:1106",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/mcp_tool_agent.py:100",
+   "verdict": "OOB"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/browser_harness_dirs.py:98",
+   "verdict": "HINT-DEAD"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "tools/browser_harness_dirs.py:170",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 134
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "utils.py:679",
+   "verdict": "DEAD-FILE"
+  },
+  {
+   "cap": "tools-toolsets",
+   "anchor": "agent/terminal_image.py:374",
+   "verdict": "SHIFTED",
+   "nearest_hint_line": 366
+  }
+ ]
+}
